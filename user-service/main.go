@@ -3,7 +3,7 @@ package main
 import (
 	"net/http"
 
-	"github.com/murilopadilha/go-learning/controllers"
+	"github.com/murilopadilha/go-learning/user-service/controllers"
 )
 
 func main() {
